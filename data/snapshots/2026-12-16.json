@@ -1,12 +1,12 @@
 {
   "date": "2026-12-16",
-  "capturedAt": "2026-12-16T01:57:22.844Z",
+  "capturedAt": "2026-12-16T16:45:45.233Z",
   "servers": [
     {
       "name": "server-filesystem",
       "package": "@modelcontextprotocol/server-filesystem",
       "bucket": "list-open",
-      "capturedAt": "2026-12-16T01:56:54.129Z",
+      "capturedAt": "2026-12-16T16:45:20.864Z",
       "observedVersion": "2.4.3",
       "tools": [
         {
@@ -168,7 +168,7 @@
       "name": "server-memory",
       "package": "@modelcontextprotocol/server-memory",
       "bucket": "list-open",
-      "capturedAt": "2026-12-16T01:56:57.016Z",
+      "capturedAt": "2026-12-16T16:45:23.264Z",
       "observedVersion": "2.2.3",
       "tools": [
         {
@@ -267,7 +267,7 @@
       "name": "server-everything",
       "package": "@modelcontextprotocol/server-everything",
       "bucket": "list-open",
-      "capturedAt": "2026-12-16T01:56:59.367Z",
+      "capturedAt": "2026-12-16T16:45:25.252Z",
       "observedVersion": "2.4.1",
       "tools": [
         {
@@ -450,7 +450,7 @@
       "name": "server-sequential-thinking",
       "package": "@modelcontextprotocol/server-sequential-thinking",
       "bucket": "list-open",
-      "capturedAt": "2026-12-16T01:57:02.702Z",
+      "capturedAt": "2026-12-16T16:45:28.402Z",
       "observedVersion": "2.2.1",
       "tools": [
         {
@@ -477,8 +477,8 @@
       "name": "context7-mcp",
       "package": "@upstash/context7-mcp",
       "bucket": "list-open",
-      "capturedAt": "2026-12-16T01:57:05.042Z",
-      "observedVersion": "4.9.11",
+      "capturedAt": "2026-12-16T16:45:30.351Z",
+      "observedVersion": "4.9.13",
       "tools": [
         {
           "name": "resolve-library-id",
@@ -513,7 +513,7 @@
       "name": "notion-mcp-server",
       "package": "@notionhq/notion-mcp-server",
       "bucket": "list-open",
-      "capturedAt": "2026-12-16T01:57:09.602Z",
+      "capturedAt": "2026-12-16T16:45:34.112Z",
       "note": "Hands out its full tool schema with zero env vars set; auth is enforced at tools/call time, not tools/list time (Phase 0 spike 3). list-open here means 'schema capturable without credentials', not 'usable without an account' — see DECISIONS.md #12.",
       "observedVersion": "2.6.2",
       "tools": [
@@ -748,7 +748,7 @@
       "name": "mcp-server-linear",
       "package": "mcp-server-linear",
       "bucket": "list-open",
-      "capturedAt": "2026-12-16T01:57:13.643Z",
+      "capturedAt": "2026-12-16T16:45:37.699Z",
       "note": "Same caveat as notion-mcp-server (Phase 0 spike 3) — capturable without credentials, not usable without an account.",
       "observedVersion": "1.6.0",
       "tools": [
@@ -983,7 +983,7 @@
       "name": "sentry-mcp-server",
       "package": "@sentry/mcp-server",
       "bucket": "list-env-gated",
-      "capturedAt": "2026-12-16T01:57:17.956Z",
+      "capturedAt": "2026-12-16T16:45:40.787Z",
       "caveat": "Promoted via a placeholder env var (not a real credential — DECISIONS.md #11's zero-secrets guarantee holds). The real tool list may vary by credential scope from what the placeholder probe saw (DECISIONS.md #12).",
       "observedVersion": "4.8.0",
       "tools": [
@@ -1713,7 +1713,7 @@
       "name": "server-brave-search",
       "package": "@modelcontextprotocol/server-brave-search",
       "bucket": "list-env-gated",
-      "capturedAt": "2026-12-16T01:57:20.935Z",
+      "capturedAt": "2026-12-16T16:45:43.588Z",
       "caveat": "Promoted via a placeholder env var (not a real credential). The real tool list may vary by credential scope from what the placeholder probe saw (DECISIONS.md #12).",
       "observedVersion": "0.6.2",
       "tools": [
@@ -1750,7 +1750,7 @@
       "name": "stripe-mcp",
       "package": "@stripe/mcp",
       "bucket": "list-timeout",
-      "capturedAt": "2026-12-16T01:57:22.844Z",
+      "capturedAt": "2026-12-16T16:45:45.233Z",
       "reason": "tools/list proxies to a live authenticated HTTP endpoint; a placeholder key gets a real 401 from that endpoint, and the local process hangs rather than failing cleanly — the probe's timeout is what ends it, not the server (Phase 0 spike 3). Kept in the seed list with no measurement, per DECISIONS.md #12."
     }
   ],
